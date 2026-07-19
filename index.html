@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Super Chess Players HQ</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- header -->
+
+        <header class="card header">
+
+            <h1>
+                🏢 The Super Chess<br>
+                Players HQ
+            </h1>
+
+            <div id="currentTime"></div>
+
+        </header>
+
+        <!-- api -->
+
+        <section class="card">
+
+            <h2 class="section-title gold">
+                📡 club intel
+            </h2>
+
+            <div class="list">
+
+    <div class="item">
+        👥 <strong>Total Members:</strong>
+        <span id="memberCount">Loading...</span>
+    </div>
+
+    <div class="item">
+        🟢 <strong>This Week:</strong>
+        <span id="weeklyCount">Loading...</span>
+    </div>
+
+    <div class="item">
+        🟡 <strong>This Month:</strong>
+        <span id="monthlyCount">Loading...</span>
+    </div>
+
+    <div class="item">
+
+    <strong>⭐ Newest Recruits</strong>
+
+    <div id="newestMembers">
+
+        Loading...
+
+    </div>
+
+</div>
+
+    <div class="item">
+        🕒 <strong>Latest Join:</strong>
+        <span id="latestJoin">Loading...</span>
+    </div>
+
+    <div class="item">
+        🔄 <strong>Last Updated:</strong>
+        <span id="lastUpdated">Waiting...</span>
+    </div>
+
+</div>
+
+        </section>
+
+        <!-- executive -->
+
+        <section class="card">
+
+            <h2 class="section-title gold">
+                🛡️ Executive Council
+            </h2>
+
+            <div class="list">
+
+                <div class="item">
+                    👤
+                    <strong>Founder / Owner:</strong>
+                    @DryLikeableCroc
+                </div>
+
+                <div class="item">
+                    💎
+                    <strong>Command Authority:</strong>
+                    @Nubster2811 and @IshaanVenkat
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- progress -->
+
+        <section class="card">
+
+            <h2 class="section-title orange">
+                📈 progress tracker
+            </h2>
+
+            <div class="list">
+
+                <div class="item">
+
+                    <div class="progress-header">
+
+                        <span id="phase1Label">
+                            🏁 Phase 1: 10 Members
+                        </span>
+
+                        <span id="phase1Status">
+                            Loading...
+                        </span>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div
+                            id="phase1Bar"
+                            class="progress-fill"
+                            style="width:0%">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="item">
+
+                    <div class="progress-header">
+
+                        <span id="phase2Label">
+                            🚀 Phase 2: 50 Members
+                        </span>
+
+                        <span id="phase2Status">
+                            Loading...
+                        </span>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div
+                            id="phase2Bar"
+                            class="progress-fill"
+                            style="width:0%">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="item">
+
+                    <div class="progress-header">
+
+                        <span id="phase3Label">
+                            👑 Phase 3: 100 Members
+                        </span>
+
+                        <span id="phase3Status">
+                            Loading...
+                        </span>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div
+                            id="phase3Bar"
+                            class="progress-fill"
+                            style="width:0%">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+                <!-- allies -->
+
+        <section class="card">
+
+            <h2 class="section-title gold">
+                🌐 strategic coalition
+            </h2>
+
+            <div class="list">
+
+                <div class="item">
+
+                    🏭
+                    <a href="https://www.chess.com/club/people-of-kingdom" target="_blank" rel="noopener">
+                        People of Kingdom
+                    </a>
+
+                    <span class="note">
+                        | Founding Partner
+                    </span>
+
+                </div>
+
+                <div class="item">
+
+                    🛡️
+                    <a href="https://www.chess.com/club/conquerors-of-the-64-squares" target="_blank" rel="noopener">
+                        Conquerors of 64 Squares
+                    </a>
+
+                    <span class="note">
+                        | Strategic Partner
+                    </span>
+
+                </div>
+
+                <div class="item">
+
+                    🦉
+
+                    <strong>
+                        Chess Knight Owl Warriors
+                    </strong>
+
+                    <span class="note">
+                        | Honorary Allies
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- navigation -->
+
+        <section class="card">
+
+            <h2 class="section-title gold">
+                🧭 command center
+            </h2>
+
+            <div class="list">
+
+                <a class="item"
+                    href="https://www.chess.com/club/the-super-chess-players/announcements"
+                    target="_blank"
+                    rel="noopener">
+
+                    📣
+                    <strong>Mission Broadcasts</strong>
+
+                </a>
+
+                <a class="item"
+                    href="https://www.chess.com/clubs/forum/the-super-chess-players"
+                    target="_blank"
+                    rel="noopener">
+
+                    🗣️
+                    <strong>War Room Discussions</strong>
+
+                </a>
+
+                <a class="item"
+                    href="https://www.chess.com/leaderboard/daily?group=946723"
+                    target="_blank"
+                    rel="noopener">
+
+                    📊
+                    <strong>Rankings Command</strong>
+
+                </a>
+
+                <a class="item"
+                    href="https://www.chess.com/clubs/events/the-super-chess-players"
+                    target="_blank"
+                    rel="noopener">
+
+                    🎉
+                    <strong>Operations Calendar</strong>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- anthem -->
+
+        <section class="card">
+
+            <p class="subtitle">
+                Official HQ Anthem
+            </p>
+
+            <h2>
+                🌩️ THUNDER — IMAGINE DRAGONS
+            </h2>
+
+            <br>
+
+            <div class="button-row">
+
+                <a class="btn"
+                    href="https://www.youtube.com/watch?v=fKopy74weus&list=RDfKopy74weus&start_radio=1"
+                    target="_blank"
+                    rel="noopener">
+
+                    ▶️ Play Official Anthem
+
+                </a>
+
+                <a class="btn"
+                    href="https://www.chess.com/leaderboard"
+                    target="_blank"
+                    rel="noopener">
+
+                    🏆 View Global Rankings
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- footer -->
+
+        <footer class="card footer">
+
+            <p>
+
+                Sidebar Contribution :
+                <span>Master_ofGods</span>
+
+            </p>
+
+            <br>
+
+            <p>
+
+                Copying, reproducing, or modifying without authorization is forbidden.
+
+            </p>
+
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
